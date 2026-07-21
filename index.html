@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+  <title>藥記得</title>
+  <meta name="description" content="家人一起知道有沒有吃藥、什麼時候吃、誰吃了。" />
+  <meta name="theme-color" content="#2E6B5A" />
+  <link rel="icon" type="image/png" href="icons/favicon-32.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="藥記得" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">💊 藥記得</div>
+      <button id="settingsBtn" class="icon-btn" aria-label="設定">⚙️</button>
+    </header>
+
+    <main id="view"></main>
+
+    <nav class="bottomnav">
+      <button class="navbtn active" data-view="home"><span>🏠</span>首頁</button>
+      <button class="navbtn" data-view="history"><span>📜</span>紀錄</button>
+      <button class="navbtn" data-view="calendar"><span>📅</span>月曆</button>
+      <button class="navbtn" data-view="members"><span>👨‍👩‍👧</span>成員</button>
+    </nav>
+  </div>
+
+  <div id="sheetOverlay" class="sheet-overlay hidden">
+    <div class="sheet">
+      <div class="sheet-header">
+        <h2 id="sheetTitle"></h2>
+        <button id="sheetClose" class="icon-btn" aria-label="關閉">✕</button>
+      </div>
+      <div id="sheetBody" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
